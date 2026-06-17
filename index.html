@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iglisson Ruan</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Estilos de tipografia para o texto do artigo */
+        .article-content p { margin-bottom: 1.25em; line-height: 1.8; color: #374151; }
+        .article-content h2 { font-size: 1.5rem; font-weight: 700; margin-top: 2em; margin-bottom: 1em; color: #111827; }
+        .article-content ul { list-style-type: disc; margin-left: 1.5rem; margin-bottom: 1.25em; color: #374151; }
+        .article-content blockquote { border-left: 4px solid #6366f1; padding-left: 1rem; font-style: italic; color: #4b5563; background: #f3f4f6; padding: 1rem; border-radius: 0 0.5rem 0.5rem 0; }
+    </style>
+    <script type="module" src="./src/start/start.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col">
+
+    <!-- Navbar Fixo -->
+    <header class="bg-white shadow-sm border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#home" class="text-2xl font-black tracking-tight text-indigo-600 hover:text-indigo-800 transition-colors">Iglisson Ruan</a>
+            <nav>
+                <ul class="flex space-x-6 text-sm font-semibold text-slate-600">
+                    <li><a href="#home" class="hover:text-indigo-600 transition-colors">Início</a></li>
+                    <li><a href="#sobre" class="hover:text-indigo-600 transition-colors">Sobre</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Área de Renderização da View -->
+    <main id="app-root" class="flex-grow max-w-4xl mx-auto w-full px-4 py-10 sm:py-16">
+        <!-- O conteúdo será injetado pelo JavaScript aqui -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 mt-auto">
+        <div class="max-w-4xl mx-auto px-4 py-8 text-center text-slate-500 text-sm">
+            <p>&copy; 2026 Iglisson Raiol.</p>
+        </div>
+    </footer>
+</body>
+</html>
